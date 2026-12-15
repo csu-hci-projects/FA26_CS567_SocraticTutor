@@ -46,11 +46,13 @@ Open http://localhost:3000 in the browser.
 
 Copy the `problem` and `project` subdirectories to your home directory. It is currently hardcoded to use those because the application runs under Node's root, not the source root.
 
-Experiment mode can be initiated by using the menu `F1 > Start Experiment` and entering a participant ID. This will create a new workspace with the experiment files and open it in the IDE.
+Experiment mode can be initiated by using the menu `F1 > Experiment: Start` and entering a participant ID. This will create a new workspace with the experiment files and open it in the IDE.
 
-Use `F1 > Switch Perspective` to switch between Tutor and No Tutor modes depending on the assignment. After the experiment is completed, logs can be viewed under `~/project/<participantID>/.theia`.
+Use `F1 > View: Switch Perspective` to switch between Tutor and No Tutor modes depending on the assignment. After the experiment is completed, logs can be viewed under `~/project/<participantID>/.theia`.
 
 To export the data, run `cd ~/project && node parse-convo.js <ids>`. Raw logs are not provided in this repo, because participants did not consent to having their conversations shared.
+
+Data analysis was done using Microsoft Excel. Conversation exchanges were tagged in request-response pairs with at least one of the codes: Revealing, Repeating, or Restricting. 
 
 # AI Disclosure
 GitHub Copilot was used to assist with coding some parts of the application. Specifically, the testing and experiment services were largely AI written, due to the large amount of boilerplate involved.
