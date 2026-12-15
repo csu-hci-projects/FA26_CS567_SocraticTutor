@@ -1,9 +1,16 @@
-# widget
-The example of how to build the Theia-based applications with the widget.
+# Socratic Tutor
+This project is a Socratic coding tutor built on the Eclipse Theia IDE framework. It implements an extension with custom widgets, testing controller, and agent configuration. To enable AI features, the `CSUGPT` provider must be set to an OpenAI-compatible endpoint and API key. See the [AI Gateway](https://apimanager.ai.colostate.edu/) for details.
 
 ## Getting started
 
 Please install all necessary [prerequisites](https://github.com/eclipse-theia/theia/blob/master/doc/Developing.md#prerequisites).
+
+    git clone https://github.com/eclipse-theia/theia
+    cd theia
+    npm install
+    npm run compile
+
+Place the contents of this project in a new directory under `theia`. Once inside, run `npm install` again. This will link the compiled code to the extension.
 
 ## Running the browser example
 
@@ -33,58 +40,10 @@ Open http://localhost:3000 in the browser.
 
 *or:* launch `Start Electron Backend` configuration from VS code.
 
+**The Electron version has not been tested. Browser is recommended.**
 
-## Running the tests
+## Running the experiment
 
-    npm test
+Experiment mode can be initiated by using the menu `F1 > Start Experiment` and entering a participant ID. This will create a new workspace with the experiment files and open it in the IDE.
 
-*or* run the tests of a specific package with
-
-    cd widget
-    npm test
-
-
-## Developing with the browser example
-
-Start watching all packages, including `browser-app`, of your application with
-
-    npm run watch:browser
-
-*or* watch only specific packages with
-
-    cd widget
-    npm run watch
-
-and the browser example.
-
-    cd browser-app
-    npm run watch
-
-Run the example as [described above](#Running-the-browser-example)
-## Developing with the Electron example
-
-Start watching all packages, including `electron-app`, of your application with
-
-    npm run watch:electron
-
-*or* watch only specific packages with
-
-    cd widget
-    npm run watch
-
-and the Electron example.
-
-    cd electron-app
-    npm run watch
-
-Run the example as [described above](#Running-the-Electron-example)
-
-## Publishing widget
-
-Create a npm user and login to the npm registry, [more on npm publishing](https://docs.npmjs.com/getting-started/publishing-npm-packages).
-
-    npm login
-
-Publish packages with lerna to update versions properly across local packages, [more on publishing with lerna](https://github.com/lerna/lerna#publish).
-
-    npx lerna publish
+Use `F1 > Switch Perspective` to switch between Tutor and No Tutor modes depending on the assignment.
